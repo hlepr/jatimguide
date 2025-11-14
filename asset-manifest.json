@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/jatimguide/static/css/main.1f8756fb.css",
+    "main.js": "/jatimguide/static/js/main.e2988a89.js",
+    "index.html": "/jatimguide/index.html",
+    "main.1f8756fb.css.map": "/jatimguide/static/css/main.1f8756fb.css.map",
+    "main.e2988a89.js.map": "/jatimguide/static/js/main.e2988a89.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1f8756fb.css",
+    "static/js/main.e2988a89.js"
+  ]
+}
